@@ -48,23 +48,48 @@
 	</div>
 
 	<script>
-		function checkAnswer1() {
-			var radios = document.getElementsByName('cpu');
-			var answer;
-			for (var i = 0; i < radios.length; i++) {
-				if (radios[i].checked) {
-					answer = radios[i].value;
-					break;
-				}
-			}
-			if (answer === "Central Processing Unit") {
-				document.getElementById("result1").innerHTML = "Good job! Check point.";
-				document.getElementById("result1").className = "correct";
-			} else {
-				document.getElementById("result1").innerHTML = "Try again!";
-				document.getElementById("result1").className = "incorrect";
-			}
-		}
+		
+function checkAnswer1() {
+  var radios = document.getElementsByName('cpu');
+  var answer;
+  for (var i = 0; i < radios.length; i++) {
+    if (radios[i].checked) {
+      answer = radios[i].value;
+      break;
+    }
+  }
+  if (answer === undefined) {
+    document.getElementById("result1").innerHTML = "Please select an answer!";
+    document.getElementById("result1").className = "incorrect";
+  } else if (answer === "Central Processing Unit") {
+    document.getElementById("result1").innerHTML = "Good job! Check point.";
+    document.getElementById("result1").className = "correct";
+  } else {
+    document.getElementById("result1").innerHTML = "Try again!";
+    document.getElementById("result1").className = "incorrect";
+  }
+}
+
+function checkAnswer2() {
+  var radios = document.getElementsByName('ram');
+  var answer;
+  for (var i = 0; i < radios.length; i++) {
+    if (radios[i].checked) {
+      answer = radios[i].value;
+      break;
+    }
+  }
+  if (answer === undefined) {
+    document.getElementById("result2").innerHTML = "Please select an answer!";
+    document.getElementById("result2").className = "incorrect";
+  } else if (answer === "Memory") {
+    document.getElementById("result2").innerHTML = "Good job! Check point.";
+    document.getElementById("result2").className = "correct";
+  } else {
+    document.getElementById("result2").innerHTML = "Try again!";
+    document.getElementById("result2").className = "incorrect";
+  }
+}
 
 		function checkAnswer2() {
 			var radios = document.getElementsByName('ram');
